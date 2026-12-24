@@ -1,12 +1,16 @@
-"""Wheels: An Avoidable Risk
+"""I've Met Your Dad
 
-One-line entry (110 chars, cap 200) for Santa's funniest excuse
-for the wrong gift.
+One-line entry for Santa's funniest excuse for the wrong gift.
+A flustered Santa swaps the toy rocket for a fire extinguisher
+and the excuse confesses itself in the last five words.
 """
 
 import os
 
-ENTRY = "Ho ho! You ordered roller skates; I brought a snow shovel. My liability clerk called wheels an avoidable risk."
+ENTRY = (
+    "Ho ho, sorry! That's a fire extinguisher, not your toy rocket — "
+    "your dad said he'd light it in the garden, and I've met your dad."
+)
 
 
 def main():
