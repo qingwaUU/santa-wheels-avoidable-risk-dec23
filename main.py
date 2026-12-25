@@ -1,15 +1,18 @@
-"""I've Met Your Dad
+"""Paid in Mince Pies
 
 One-line entry for Santa's funniest excuse for the wrong gift.
-A flustered Santa swaps the toy rocket for a fire extinguisher
-and the excuse confesses itself in the last five words.
+Att3 keeps att2's winning skeleton — flustered spoken Santa, a concrete
+physical swap, a family member, and a closing twist that confesses the
+swap was deliberate — with a fresh combination: ear defenders instead of
+a drum kit, Grandma's mince-pie bribe, and Santa's verdict on the kid's
+practising.
 """
 
 import os
 
 ENTRY = (
-    "Ho ho, sorry! That's a fire extinguisher, not your toy rocket — "
-    "your dad said he'd light it in the garden, and I've met your dad."
+    "Ho ho, sorry! Those are ear defenders, not your drum kit — "
+    "Grandma slipped me two mince pies, and I've heard you practise."
 )
 
 
